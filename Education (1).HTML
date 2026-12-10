@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400;1,700&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+  <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul id="nav-links">
+    <li><a class="active" href="index.html">Home</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h1></h1>
+  <img
+      class="hero-img"
+      src="images/computer-1600.jpg"
+      srcset="images/computer-800.jpg 800w,
+              images/computer-1600.jpg 1600w,
+              images/computer-2400.jpg 2400w"
+      sizes="(min-width: 1024px) 904px, 100vw"
+      alt="person performing network work"
+      width="2400"
+      height="2400">
+  <p>Currently attending pratt community college majoring in INT.</p>
+  <p>Learning networking infastructure, security, python, and visual basic.</p>
+  <div class="video-wrapper">
+  <iframe
+    src="https://www.youtube.com/embed/ICTLygi6neE"
+    title="Campus drone tour"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+</main>
+  <footer>
+    <p>&copy; 2026 Cooper Dayton. All rights reserved.</p>
+  </footer>
+  <script src="json.js"></script>
+</body>
+</html>
+
